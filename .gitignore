@@ -1,0 +1,17 @@
+# Notebook files
+.ipynb_checkpoints/
+
+# Generated outputs
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# CatBoost
+catboost_info/
+
+# Local settings
+.env
