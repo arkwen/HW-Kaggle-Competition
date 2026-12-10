@@ -21,7 +21,8 @@ HW-Kaggle-Competition/
 │   ├── test.csv
 │   └── sample_submission.csv
 ├── notebooks/
-│   └── 01_eda_and_catboost_baseline.ipynb
+│   ├── 01_eda_and_catboost_baseline.ipynb
+│   └── 02_feature_ablation.ipynb
 ├── outputs/                 # создаётся при запуске, не хранится в Git
 ├── .gitignore
 ├── .gitattributes
@@ -38,7 +39,10 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-Открой `notebooks/01_eda_and_catboost_baseline.ipynb` и выполни ячейки сверху вниз.
+Открой ноутбуки в следующем порядке и выполняй ячейки сверху вниз:
+
+1. `01_eda_and_catboost_baseline.ipynb` — первичный EDA и CatBoost baseline.
+2. `02_feature_ablation.ipynb` — сравнение вклада отдельных групп признаков на тех же 5 фолдах.
 
 Ноутбук выполняет первичный EDA, feature engineering, 5-fold `StratifiedKFold`, обучение CatBoost, расчёт OOF Macro F1, подбор множителей вероятностей и генерацию файлов:
 
