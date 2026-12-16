@@ -1,0 +1,16 @@
+# Ноутбуки
+.ipynb_checkpoints/
+
+# Результаты локального запуска
+outputs/
+catboost_info/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Локальные настройки
+.env
+.DS_Store
